@@ -1,0 +1,8 @@
+# Repository instructions
+
+- English is mandatory across all projects, including existing documentation, comments, UI text, and diagnostic messages. Existing non-English content must be translated; this rule is not limited to new or changed content. Preserve external names and quoted source data.
+- Name project directories `<mcu-or-board>_<short-description>`, using lowercase ASCII letters and digits, one underscore between the two parts, and hyphens between words within each part. Use the MCU identifier or board name as the prefix and a short English description of the project's purpose as the suffix; for example, `rp2040_usb-webserver`, `stm32g431_temperature-controller`, or `arduino-nano_led-matrix`. Apply this convention when creating or renaming projects; migrate existing directory names only as part of an explicitly requested rename, updating all affected references together. Shared infrastructure directories such as `shared` and `toolchains` retain their functional names.
+- When creating or changing a webserver project's networking, build/flash scripts, bootloader API, or related documentation, read and follow [WEBSERVER-STANDARD.md](WEBSERVER-STANDARD.md).
+- Reuse the shared runtime and tooling for the relevant platform. Keep project entry points thin.
+- Prefer storing persistent device settings on the MCU so they survive power cycles and remain consistent across browsers and clients. Validate stored data, use safe defaults when invalid, and limit flash writes to protect endurance.
+- Run the checks appropriate to the change. Report unavailable builds and hardware checks explicitly.

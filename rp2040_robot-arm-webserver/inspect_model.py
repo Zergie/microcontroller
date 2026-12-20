@@ -1,0 +1,1 @@
+{'document': app.activeDocument.name, 'servos': [o.fullPathName for o in app.activeProduct.rootComponent.allOccurrences if o.component.name == 'SG90 Servo'], 'joints': [{'name': j.name, 'type': j.jointMotion.objectType} for c in app.activeProduct.allComponents for j in c.joints]}

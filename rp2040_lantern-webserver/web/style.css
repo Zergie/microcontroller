@@ -1,0 +1,69 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #1e1713;
+  color: #fff1dc;
+  accent-color: #ffb34e;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { background: radial-gradient(ellipse at 50% 30%, #69402255, transparent 65%); }
+main {
+  width: 100%;
+  max-width: 520px;
+  height: 100vh;
+  height: 100dvh;
+  margin: auto;
+  padding: max(12px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
+    max(12px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: 8px;
+}
+header { text-align: center; }
+.eyebrow { font-size: .6rem; letter-spacing: .16em; color: #e4af76; }
+h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(1.8rem, 5.5dvh, 3rem);
+  line-height: 1.02;
+  margin: 8px 0;
+}
+p, footer { color: #d0baa5; line-height: 1.4; }
+header p { margin: 8px 0 0; font-size: .85rem; }
+.lantern { display: grid; place-items: center; min-height: 0; overflow: hidden; }
+.lantern span { font-size: clamp(2rem, 8dvh, 5rem); color: #ffc568; text-shadow: 0 0 40px #ff8c23; }
+section { background: #32251d; border: 1px solid #60412c; border-radius: 24px; padding: clamp(12px, 2dvh, 20px); }
+label { display: flex; align-items: center; justify-content: space-between; font-weight: 600; gap: 12px; margin-top: 10px; }
+output { font-variant-numeric: tabular-nums; color: #ffc568; }
+.power { margin: 0 0 10px; min-height: 32px; }
+.power input { width: 28px; height: 28px; margin: 0; }
+input[type=range] { display: block; width: 100%; height: 44px; margin: 0; touch-action: none; }
+.ends { display: flex; justify-content: space-between; font-size: .7rem; color: #d0baa5; }
+button { width: 100%; min-height: 44px; border: 0; border-radius: 14px; margin-top: 14px; background: #ffc568; color: #322017; font: 600 1rem system-ui; cursor: pointer; }
+button:disabled { opacity: .5; }
+input:focus-visible, button:focus-visible { outline: 3px solid #fff1dc; outline-offset: 3px; }
+#status { font-size: .75rem; line-height: 1.3; min-height: 2.6em; margin: 8px 0 0; overflow-wrap: anywhere; }
+footer { text-align: center; font-size: .65rem; margin: 0; }
+@media (max-height: 650px) and (orientation: portrait) {
+  header p, .eyebrow { display: none; }
+  h1 { font-size: 1.8rem; margin: 0; }
+  footer { font-size: .6rem; }
+  main { gap: 4px; }
+}
+@media (orientation: landscape) and (min-width: 480px) {
+  main { max-width: 980px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 8px 24px; }
+  header { grid-column: 1; grid-row: 1; align-self: start; }
+  .lantern { grid-column: 1; grid-row: 1; align-self: end; height: 40%; }
+  section { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  footer { grid-column: 1; grid-row: 2; }
+}
+@media (orientation: landscape) and (max-height: 450px) {
+  section { padding: 10px 16px; border-radius: 18px; }
+  label { margin-top: 4px; font-size: .85rem; }
+  .power { margin-bottom: 4px; }
+  input[type=range] { height: 36px; }
+  button { margin-top: 8px; }
+  #status { margin-top: 6px; font-size: .7rem; }
+  header p { font-size: .75rem; }
+}

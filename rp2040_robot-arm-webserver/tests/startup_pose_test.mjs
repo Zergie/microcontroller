@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {shoulderUprightStartupPose} from '../web/startup-pose.js';
+import {fromPulses} from '../web/kinematics.js';
+import {jogTargets} from '../web/jog-targets.js';
+const calibration=[{low:-90,high:90},{low:96.5979381443299,high:-27.525773195876283},{low:40.10752688172043,high:-174.94623655913978}];
+const axes=[2500,1704,2500,2500].map((max_us,id)=>({id,min_us:500,max_us,target_us:1500,current_us:1500,enabled:false}));
+const pose=shoulderUprightStartupPose(axes,calibration);
+assert.deepEqual(pose.pulses,[1500,564,1710,1500]);
+const decoded=fromPulses(axes.map((axis,i)=>({...axis,current_us:pose.pulses[i]})),calibration);
+assert(Math.abs(decoded[1]-90)<.1);assert(Math.abs(decoded[2]+90)<.1);
+assert(Math.abs(pose.point.height-103.05)<.1);
+const uprightAxes=axes.map((axis,i)=>({...axis,current_us:pose.pulses[i],step_us:50}));
+assert(jogTargets(uprightAxes,calibration,{turn:0,reach:0,height:-1},.08),'The joysticks must be able to leave the shoulder-upright starting pose');
+assert.equal(shoulderUprightStartupPose(axes,null),null);
+assert.equal(shoulderUprightStartupPose(axes,[calibration[0],{low:0,high:60},calibration[2]]),null,'Unreachable upright pose must not be clamped into another pose');
+axes[0].enabled=true;
+assert.equal(shoulderUprightStartupPose(axes,calibration),null,'An already powered arm keeps its live pose');
+console.log('calibrated upright startup, limits and enabled-arm preservation tests passed');

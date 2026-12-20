@@ -1,0 +1,690 @@
+{
+  "document": "Scout - SG90 Druckgepruefter Feingreifer (~recovered)",
+  "units": "Fusion native: cm, radians",
+  "joints": [
+    {
+      "name": "J2 Schulter | ab Home 65 Grad",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointV"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointOcc->getDOFAxis(value, dofAxis)"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : dof"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : dof"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : dof"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : dof"
+        }
+      },
+      "occurrenceOne": "printed:1+05 Drehteller:1",
+      "occurrenceTwo": "printed:1+06 Oberarm:1"
+    },
+    {
+      "name": "J3 Ellbogen | ab Home -90 Grad",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointV"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointOcc->getDOFAxis(value, dofAxis)"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : dof"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : dof"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : dof"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : dof"
+        }
+      },
+      "occurrenceOne": "printed:1+06 Oberarm:1",
+      "occurrenceTwo": "printed:1+07 Unterarm:1"
+    },
+    {
+      "name": "J4 Antrieb links integriert",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+13 Greiferbasis:1",
+      "occurrenceTwo": "printed:1+31 Servohebel:1"
+    },
+    {
+      "name": "J5 Folgehebel links",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+13 Greiferbasis:1",
+      "occurrenceTwo": "printed:1+32 Folgehebel:1"
+    },
+    {
+      "name": "J6 Backe links C",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+31 Servohebel:1",
+      "occurrenceTwo": "printed:1+33 Backe links:1"
+    },
+    {
+      "name": "J7 Backe links D",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+32 Folgehebel:1",
+      "occurrenceTwo": "printed:1+33 Backe links:1"
+    },
+    {
+      "name": "J8 Herringbone Gegenantrieb integriert",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+13 Greiferbasis:1",
+      "occurrenceTwo": "printed:1+42 Gegenhebel:1"
+    },
+    {
+      "name": "J9 Folgehebel rechts",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+13 Greiferbasis:1",
+      "occurrenceTwo": "printed:1+32 Folgehebel:2"
+    },
+    {
+      "name": "J10 Backe rechts C",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+42 Gegenhebel:1",
+      "occurrenceTwo": "printed:1+43 Backe rechts:1"
+    },
+    {
+      "name": "J11 Backe rechts D",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "geometryOrOriginTwo": {
+        "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+      },
+      "motion": {
+        "rotationValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "rotationAxisVector": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "limits": {
+        "isMinimumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "minimumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "isMaximumValueEnabled": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        },
+        "maximumValue": {
+          "error": "2 : InternalValidationError : jointId.isNotNull() || jointIdNew.isNotNull()"
+        }
+      },
+      "occurrenceOne": "printed:1+32 Folgehebel:2",
+      "occurrenceTwo": "printed:1+43 Backe rechts:1"
+    },
+    {
+      "name": "J1 Basis | +/-90 Grad",
+      "component": "printed",
+      "geometryOrOriginOne": {
+        "error": "2 : InternalValidationError : targetObj"
+      },
+      "geometryOrOriginTwo": {
+        "origin": [
+          0.0,
+          0.0,
+          0.64
+        ],
+        "primaryAxisVector": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "secondaryAxisVector": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "thirdAxisVector": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "motion": {
+        "rotationValue": 0.2209218574433091,
+        "rotationAxisVector": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "limits": {
+        "isMinimumValueEnabled": true,
+        "minimumValue": -1.5707963267948966,
+        "isMaximumValueEnabled": true,
+        "maximumValue": 1.5707963267948966
+      },
+      "occurrenceOne": "printed:1+05 Drehteller:1",
+      "occurrenceTwo": "printed:1+01 Standfuss:1"
+    }
+  ],
+  "occurrences": [
+    {
+      "name": "printed:1+01 Standfuss:1",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -9.001,
+          -4.401000000000001,
+          -0.0009999928474426203
+        ],
+        [
+          3.4010000000000016,
+          8.001000000000001,
+          0.641
+        ]
+      ]
+    },
+    {
+      "name": "printed:1+05 Drehteller:1",
+      "transform": [
+        0.31965579264846833,
+        -0.9475337325005202,
+        6.123233854271172e-17,
+        3.3457992026524282e-12,
+        0.9475337325005205,
+        0.31965579264846816,
+        -6.123234113922017e-17,
+        3.467813243749333e-13,
+        3.844643703679627e-17,
+        7.759297883168799e-17,
+        1.000000000000079,
+        1.040000000061543,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -4.086849007801647,
+          -4.086849007804648,
+          0.6389999989975508
+        ],
+        [
+          4.086849007808339,
+          4.086849007805339,
+          4.841000000061963
+        ]
+      ]
+    },
+    {
+      "name": "printed:1+06 Oberarm:1",
+      "transform": [
+        0.15230029130963635,
+        -0.9475337325005511,
+        -0.2810417176162147,
+        3.601543108883165e-12,
+        0.4514533032231714,
+        0.31965579264839,
+        -0.8330726794435798,
+        7.602807272633072e-13,
+        0.8792010784092747,
+        -3.300639545319223e-17,
+        0.4764509037919129,
+        3.640000000062359,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -2.625222525198701,
+          -1.796684648237002,
+          2.2283046221553544
+        ],
+        [
+          2.3809508956132963,
+          4.326106611612183,
+          10.09637407262937
+        ]
+      ]
+    },
+    {
+      "name": "printed:1+07 Unterarm:1",
+      "transform": [
+        0.3100139357987307,
+        -0.9475337325004879,
+        0.07791781172676056,
+        0.8376516022071835,
+        0.918953037830911,
+        0.3196557926484441,
+        0.2309664228576204,
+        2.4829931677286767,
+        -0.2437553566015203,
+        -1.3074053346250221e-16,
+        0.9698367523083913,
+        8.475605931314087,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -1.192466893033807,
+          0.9998216359019301,
+          6.382243946794641
+        ],
+        [
+          2.87860736478197,
+          8.159014343425227,
+          9.569570888852786
+        ]
+      ]
+    },
+    {
+      "name": "printed:1+13 Greiferbasis:1",
+      "transform": [
+        0.3100139357987296,
+        -0.9475337325004841,
+        0.07791781172676018,
+        0.8376516022071965,
+        0.9189530378309068,
+        0.3196557926484443,
+        0.23096642285762026,
+        2.482993167728699,
+        -0.24375535660151887,
+        -4.029065316336732e-16,
+        0.9698367523083895,
+        8.47560593131408,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          0.19008549195415847,
+          4.886862227707596,
+          6.471812846241713
+        ],
+        [
+          5.796136989738378,
+          12.028669591220993,
+          9.689739138180617
+        ]
+      ]
+    },
+    {
+      "name": "hardware:1+SG90 Servo:2",
+      "transform": [
+        0.319655792648468,
+        -6.259510769832979e-17,
+        -0.9475337325005191,
+        3.3502318146838507e-12,
+        0.9475337325005194,
+        1.7613367227158135e-16,
+        0.31965579264846833,
+        3.5278960350956687e-13,
+        1.4688370713928182e-16,
+        -1.0000000000000793,
+        1.156131246557265e-16,
+        3.640000000061732,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -0.6965185385322166,
+          -3.0434963411442237,
+          3.0340000000616834
+        ],
+        [
+          3.2506291674757115,
+          1.0103906146385548,
+          4.24600000006178
+        ]
+      ]
+    },
+    {
+      "name": "hardware:1+SG90 Servo:3",
+      "transform": [
+        0.15230029130963546,
+        0.2810417176162164,
+        -0.947533732500552,
+        0.8376516022065974,
+        0.45145330322317223,
+        0.8330726794435798,
+        0.31965579264839095,
+        2.4829931677282087,
+        0.8792010784092775,
+        -0.47645090379191496,
+        -1.5849575506218205e-16,
+        8.475605931313389,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          0.334987353708903,
+          0.014125796948568414,
+          6.273735136996901
+        ],
+        [
+          4.08019108612729,
+          3.4694040884995676,
+          9.70156352859558
+        ]
+      ]
+    },
+    {
+      "name": "hardware:1+SG90 Servo:4",
+      "transform": [
+        0.31001393579873093,
+        -0.9475337325004863,
+        0.0779178117267598,
+        3.8896504270323313,
+        0.918953037830911,
+        0.31965579264844407,
+        0.23096642285762056,
+        7.775786060520767,
+        -0.24375535660151817,
+        -3.953837114675993e-16,
+        0.9698367523083906,
+        8.516541258061412,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          2.4015690610261187,
+          4.873134955259996,
+          5.278329381585126
+        ],
+        [
+          4.7944086423008,
+          8.949332375616333,
+          9.047922750778625
+        ]
+      ]
+    },
+    {
+      "name": "hardware:1+SG90 Servo:5",
+      "transform": [
+        4.930380657631324e-32,
+        -1.0,
+        -9.860761315262648e-32,
+        -5.5,
+        -1.0,
+        0.0,
+        7.928472331987238e-32,
+        2.3979,
+        -6.440103936744652e-34,
+        5.7777898331617076e-33,
+        -1.0,
+        0.82,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds": [
+        [
+          -6.106,
+          1.3319,
+          0.819
+        ],
+        [
+          -4.894,
+          4.5739,
+          3.8909999999999996
+        ]
+      ]
+    }
+  ]
+}

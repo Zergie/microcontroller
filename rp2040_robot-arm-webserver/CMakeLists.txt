@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.13)
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
+set(PICO_BOARD pico CACHE STRING "Board type")
+include(../shared/rp2040-usb-web/pico_sdk_import.cmake)
+project(robot_arm_webserver C CXX ASM)
+pico_sdk_init()
+include(../shared/rp2040-usb-web/CMakeLists.txt)
+add_executable(robot_arm_webserver main.c arm.c web_routes.c pin_storage.c device_storage.c)
+target_include_directories(robot_arm_webserver PRIVATE ${CMAKE_CURRENT_LIST_DIR})
+target_link_libraries(robot_arm_webserver hardware_pwm hardware_clocks hardware_flash pico_flash)
+target_compile_definitions(robot_arm_webserver PRIVATE PICO_FLASH_ASSUME_CORE1_SAFE=1)
+target_link_options(robot_arm_webserver PRIVATE "LINKER:--script=${CMAKE_CURRENT_LIST_DIR}/reserve.ld")
+set_property(TARGET robot_arm_webserver APPEND PROPERTY LINK_DEPENDS "${CMAKE_CURRENT_LIST_DIR}/reserve.ld")
+target_usb_web(robot_arm_webserver "${CMAKE_CURRENT_LIST_DIR}/web")
+pico_set_program_name(robot_arm_webserver "Scout arm")
+pico_set_program_version(robot_arm_webserver "0.1")
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+add_custom_command(TARGET robot_arm_webserver POST_BUILD
+    COMMAND ${Python3_EXECUTABLE} "${CMAKE_CURRENT_LIST_DIR}/tools/check_uf2_settings.py"
+        "${CMAKE_CURRENT_BINARY_DIR}/robot_arm_webserver.uf2"
+    VERBATIM)

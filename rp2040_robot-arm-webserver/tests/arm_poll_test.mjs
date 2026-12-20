@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {pollArm} from '../web/arm-poll.js';
+let state={enabled:true},busy=false,failures=0,requests=[],drop=0;
+const io={isBusy:()=>busy,setBusy:v=>{busy=v;},async request(path,method){requests.push([path,method]);if(drop>0){drop--;throw Error('Disconnected');}return state;},render:data=>{state=data;},failed:()=>{failures++;},flushControl:()=>{}};
+for(let i=0;i<100;i++)await pollArm(io);
+assert.equal(state.enabled,true);
+assert(requests.every(([path,method])=>path==='/api/arm.json'&&method===undefined),'Polling must only read status');
+busy=true;const count=requests.length;await pollArm(io);assert.equal(requests.length,count);assert.equal(state.enabled,true);
+busy=false;drop=1;await pollArm(io);assert.equal(failures,0);
+drop=2;await pollArm(io);assert.equal(failures,1);assert.equal(busy,false);assert.equal(state.enabled,true);
+assert(requests.every(([,method])=>method!=='POST'),'Status polling cannot change servo power');
+console.log('read-only arm status polling tests passed');

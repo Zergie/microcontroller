@@ -29,6 +29,11 @@ not replace them. Internal `/_api/` URIs select responses without executing comm
 An application may override the default 400/404 response text. The shared 503
 response is used for connection or memory exhaustion.
 
+Applications controlling actuators can register a nonblocking cleanup callback
+with `system_set_bootsel_prepare`. It runs once when BOOTSEL is requested,
+before the delayed reboot. Disable actuator outputs and reject subsequent
+activation commands until reset; the robot arm uses this to remove servo pulses.
+
 Keep `LWIP_HTTPD_FILE_EXTENSION` and the `HTTP_IS_DATA_VOLATILE` copy policy:
 lwIP may close the file before TCP acknowledges its bytes. Also preserve the
 tested iOS NCM negotiation and immediate USB backpressure behavior.

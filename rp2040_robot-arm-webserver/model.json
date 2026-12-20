@@ -1,0 +1,55 @@
+{
+  "document": "Scout - SG90 Druckgepruefter Feingreifer",
+  "servos": [
+    "hardware:1+SG90 Servo:2",
+    "hardware:1+SG90 Servo:3",
+    "hardware:1+SG90 Servo:4",
+    "hardware:1+SG90 Servo:5"
+  ],
+  "joints": [
+    {
+      "name": "J2 Schulter | ab Home 65 Grad",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J3 Ellbogen | ab Home -90 Grad",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J4 Antrieb links integriert",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J5 Folgehebel links",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J6 Backe links C",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J7 Backe links D",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J8 Herringbone Gegenantrieb integriert",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J9 Folgehebel rechts",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J10 Backe rechts C",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J11 Backe rechts D",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    },
+    {
+      "name": "J1 Basis | +/-90 Grad",
+      "type": "adsk::fusion::RevoluteJointMotion"
+    }
+  ]
+}
